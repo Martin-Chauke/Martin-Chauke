@@ -1,5 +1,5 @@
 
- **Computer Science Major** | **Python,Java Developer** | **AI & Data Science Focused** 
+ **AI Major @USTHB** | **Python,Java Developer** | **AI & Data Science Focused** 
 
 ---
 
