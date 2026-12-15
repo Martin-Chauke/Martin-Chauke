@@ -29,7 +29,7 @@ Flask · FastAPI · Django REST Framework · HTML · CSS
 
 **Databases & Data Engineering**
 
-PostgreSQL · Apache Spark · SQL
+PostgreSQL · Apache Spark · SQL · Oracle Database(SQLPlus)
 
 **Development Tools & Platforms**
 
