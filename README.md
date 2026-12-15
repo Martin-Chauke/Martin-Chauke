@@ -1,7 +1,7 @@
 
-### AI Engineer in Progress | Computer Science & Mathematics Engineering @ USTHB
+### AI Engineer in Progress |  Mathematics & Computer Science Engineering @ USTHB
 
-I'm a third-year Computer Science and Mathematics Engineering student at **USTHB**, specializing in Artificial Intelligence. I'm passionate about building intelligent systems, exploring machine learning research, and developing software that solves real-world problems.
+I'm a third-year Mathematics and Computer Science  Engineering student at **USTHB**, specializing in Artificial Intelligence. I'm passionate about building intelligent systems, exploring machine learning research, and developing software that solves real-world problems.
 
 I enjoy working at the intersection of **Artificial Intelligence, Data Science, and Software Engineering**, turning ideas and data into practical solutions.
 
@@ -18,7 +18,7 @@ I enjoy working at the intersection of **Artificial Intelligence, Data Science, 
 
 **Languages**
  
-Python · Java · SQL · JavaScript
+Python · Java · SQL · JavaScript · C/C++ · C# 
 
 **AI & Data Science**
 
@@ -30,7 +30,7 @@ Flask · FastAPI · Django REST Framework
 
 **Tools & Technologies**
 
-Git · GitHub · Apache Spark · PostgreSQL · Linux ' UNITY3DGame Development
+Git · GitHub · Apache Spark · PostgreSQL · Linux ·UNITY3DGame Development ·Blender(3D rendering).
 
 ### 🚀 What I'm Working Towards
 
