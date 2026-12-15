@@ -41,7 +41,7 @@ Unity 3D · Blender
 
 ---
 
-###  Products & Projects
+###  Some Products & Projects highlight
 
 Beyond coursework and research, I enjoy building software products and contributing to solutions that address real-world challenges.
 
