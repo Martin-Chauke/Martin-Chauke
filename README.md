@@ -1,6 +1,6 @@
-### AI Engineer in Progress | Mathematics & Computer Science Engineering @ USTHB
+### AI Engineer in Progress | Mathematics & Computer Science Engineering  
 
-I'm a third-year Mathematics and Computer Science Engineering student at **USTHB**, specializing in Artificial Intelligence. I'm passionate about building intelligent systems, exploring machine learning research, and developing software that solves real-world problems.
+I'm a Mathematics and Computer Science Engineering undergraduate student at **USTHB**, specializing in Artificial Intelligence. I'm passionate about building intelligent systems, exploring machine learning research, and developing software that solves real-world problems.
 
 I enjoy working at the intersection of **Artificial Intelligence, Data Science, and Software Engineering** — transforming ideas into practical solutions, building products, and exploring the potential of technology to make a meaningful impact.
 
