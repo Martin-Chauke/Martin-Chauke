@@ -63,9 +63,9 @@ Exploring deep learning, medical image analysis, predictive modelling, and machi
 
  **Projects:** [Explore my GitHub repositories](https://github.com/Martin-Chauke?tab=repositories)
 
-*Note: Some of my development work is maintained in private repositories.*
+ 
 
-Some of my development work is maintained in private repositories, but I'm always happy to share more about the projects and systems I've worked on.
+* Note: Some of my development work is maintained in private repositories, but I'm always happy to share more about the projects and systems I've worked on.*
 
 ---
 
